@@ -38,4 +38,10 @@ Notes:
 >         pass
 
 ## Creating a SCPI driver
+A good example is the terrasas driver.
 
+## Creating a VISA driver
+A good example is the Yokogawa WT3000 driver.  Using pyvisa is fairly straightforward. 
+
+## Creating a .NET driver
+The pythonnet (http://pythonnet.github.io/) package is preferred at this time. Pythonnet loads all imports referred within the dll file. Python and the dll must have the same bitness. 
