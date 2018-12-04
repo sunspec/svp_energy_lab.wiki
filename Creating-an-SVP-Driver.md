@@ -20,20 +20,20 @@ Notes:
 * The abstraction layers include objects with methods that should be populated in the drivers. For instance, pvsim.py includes the following
 
 > class PVSim(object):
-
+>
 >     def __init__(self, ts, group_name, params=None):
 >         self.ts = ts
 >         self.group_name = group_name
-
+>
 >     def close(self):
 >         pass
-
+>
 >     def info(self):
 >         pass
-
+>
 >     def irradiance_set(self, irradiance=1000):
 >         pass
-
+>
 >     def power_set(self, power):
 >         pass
 
