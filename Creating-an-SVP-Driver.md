@@ -19,8 +19,8 @@ Notes:
 * The abstraction layers (battsim.py, das.py, der.py, gridsim.py, loadsim.py, pvsim.py) scan the svpelab for all the files with the associated prefix (e.g., pvsim_) and populate the list of devices with those drivers. 
 * The abstraction layers include objects with methods that should be populated in the drivers. For instance, pvsim.py includes the following
 
-`
-class PVSim(object):
+```
+class PVSim (object):
 
     def __init__(self, ts, group_name, params=None):
         self.ts = ts
@@ -37,8 +37,7 @@ class PVSim(object):
 
     def power_set(self, power):
         pass
-`
-
+```
 ## Creating a SCPI driver
 A good example is the terrasas driver.
 
