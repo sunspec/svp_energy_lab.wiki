@@ -33,5 +33,7 @@ When you are ready to edit or add to the SVP codebase on GitHub, please take the
 7.	‘Commit’ the code changes to your local directory. 
 8.	‘Push’ the changes to your GitHub account. 
 9.	Issue a ‘pull request’ on the SunSpec version of the code. 
+10.     Later, after there are other updates to the sunspec upstream master, pull those updates into your local codebase: 'git pull https://github.com/sunspec/svp_energy_lab dev'
+
 
 More details of this process are here: https://git-scm.com/book/en/v2/GitHub-Contributing-to-a-Project
