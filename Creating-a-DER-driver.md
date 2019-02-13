@@ -8,8 +8,8 @@ Here are the step-by-step instructions for creating a DER driver:
 6. If you have a TCP/IP-connected device, this example will work well and all that needs to happen is to replace the registers in the file. 
 7. If you have a RTU connected device, the following code should be used to connect to the equipment: 
 
-`import sunspec.core.modbus.client as client
-inv = client.ModbusClientDeviceRTU(slave_id=2, name='com5', baudrate=19200, parity=None, timeout=2)`
+`import sunspec.core.modbus.client as client'
+'inv = client.ModbusClientDeviceRTU(slave_id=2, name='com5', baudrate=19200, parity=None, timeout=2)`
 
 Note the client parameters are documented here: https://github.com/sunspec/pysunspec/blob/master/sunspec/core/modbus/client.py
 
@@ -19,9 +19,8 @@ Once you have created the inv object, you can read data from the device using co
 
 And write to the device using commands like:
 
-`reg_value = int(abs(round(pf, 4) * 10000))
-
-inv.write(40024, util.u16_to_data(int(reg_value))) # which writes a 16 bit unsigned integer to register 40024`
+`reg_value = int(abs(round(pf, 4) * 10000))'
+'inv.write(40024, util.u16_to_data(int(reg_value))) # which writes a 16 bit unsigned integer to register 40024`
 
 The one thing that we've seen a problem with is that the register numbers in documentation do not always align perfectly
 with the Modbus read tools because they start the index in a different place. If you can use some simple tools to verify
