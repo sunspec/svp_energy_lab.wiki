@@ -9,6 +9,7 @@ Here are the step-by-step instructions for creating a DER driver:
 7. If you have a RTU connected device, the following code should be used to connect to the equipment: 
 
 `import sunspec.core.modbus.client as client`
+
 `inv = client.ModbusClientDeviceRTU(slave_id=2, name='com5', baudrate=19200, parity=None, timeout=2)`
 
 Note the client parameters are documented here: https://github.com/sunspec/pysunspec/blob/master/sunspec/core/modbus/client.py
