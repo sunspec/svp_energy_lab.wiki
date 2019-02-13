@@ -27,4 +27,4 @@ And write to the device using commands like:
 The one thing that we've seen a problem with is that the register numbers in documentation do not always align perfectly
 with the Modbus read tools because they start the index in a different place. If you can use some simple tools to verify
 the registers, this should work for you. Just be aware that you may need to shift the registers one or two numbers from
-the ABB/Power-One reported values. Hopefully not.
+the DER reported values. Hopefully not.
