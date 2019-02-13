@@ -20,6 +20,7 @@ Once you have created the inv object, you can read data from the device using co
 And write to the device using commands like:
 
 `reg_value = int(abs(round(pf, 4) * 10000))
+
 inv.write(40024, util.u16_to_data(int(reg_value))) # which writes a 16 bit unsigned integer to register 40024`
 
 The one thing that we've seen a problem with is that the register numbers in documentation do not always align perfectly
