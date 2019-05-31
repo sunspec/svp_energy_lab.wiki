@@ -28,8 +28,8 @@ When you are ready to edit or add to the SVP codebase on GitHub, please take the
 2.	Fork the repository
 3.	Use git bash (https://git-scm.com/download/win) or some other GUI to clone the repository. 
 4.	Checkout the dev branch. 
-> git fetch origin
-> git checkout -b dev origin/dev
+`git fetch origin`
+`git checkout -b dev origin/dev`
 5.	Make the changes to the code on your computer. 
 6.	‘Add’ the changes to git. 
 7.	‘Commit’ the code changes to your local directory. 
