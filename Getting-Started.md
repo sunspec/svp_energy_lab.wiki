@@ -38,11 +38,10 @@ When you are ready to edit or add to the SVP codebase on GitHub, please take the
 10. Later, after there are other updates to the sunspec upstream master, pull those updates into your local codebase: 'git pull https://github.com/sunspec/svp_energy_lab dev' or:\
 `$ git remote add upstream https://github.com/sunspec/svp_energy_lab`\
 `$ git fetch upstream`\
-`# then: (like "git pull" which is fetch + merge)`\
+then: (like "git pull" which is fetch + merge)\
 `$ git merge upstream/dev dev`\
-`# or, better, replay your local work on top of the fetched branch`\
-`# like a "git pull --rebase"`\
-`$ git rebase upstream/master`
+or, better, replay your local work on top of the fetched branch, like a "git pull --rebase"\
+`$ git rebase upstream/dev`
 
 
 More details of this process are here: https://git-scm.com/book/en/v2/GitHub-Contributing-to-a-Project
